@@ -22,4 +22,4 @@ Runtime credentials, deployment-specific configuration, generated caches, privat
 
 ## License
 
-Project code is licensed under [MITNC-1.0](LICENSE). Bundled third-party knowledge data remains subject to its source terms.
+Project code is licensed under the [MIT License](LICENSE). Bundled third-party knowledge data remains subject to its source terms.
